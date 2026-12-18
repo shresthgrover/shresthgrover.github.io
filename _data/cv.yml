@@ -50,14 +50,26 @@
 - title: Publications
   type: time_table
   contents:
+    - title: "CoDiffusion: Harmonizing Layouts and Image Generation through Joint Diffusion"
+      year: Under Submission
+      description: "S. Grover, S. Aggarwal, D. Srivastava, Z. Tu"
+    - title: "EgoLAP: Learning from Egocentric Human Data through Language-Action Reasoning"
+      year: ICLR 2027
+      description: "L. Zha, S. Grover, T. Yin, S. M. Bateman, H. Pan, M. Zhang, A. Onol, A. Z. Ren, D. Shah, A. Majumdar"
+    - title: "OverLay++: Dense-Overlap Layout-to-Image Generation Dataset"
+      year: NeurIPS 2026
+      description: "S. Aggarwal, S. Grover, D. Srivastava, H. Xu, B. Li, X. Zhang, E. J. Armand, C. Li, J. Xie, Z. Tu"
+    - title: "CosPlan: A Benchmark for Corrective Sequential Planning"
+      year: ECCV 2026
+      description: "S. Grover, V. Vineet, Y. S. Rawat"
     - title: "Enhancing Generalization in VLA Models by Preserving Pretrained Representations"
-      year: Under Review
+      year: IROS 2026
       description: "S. Grover, A. Gopalkrishnan, Bo Ai, H. I. Christensen, H. Su, Xuanlin Li"
+    - title: "How Do Inpainting Artifacts Propagate to Language?"
+      year: ACL 2026
+      description: "P. Yashwante, D. Abrahamyan, S. Grover, S. Rao"
     - title: "Navigating Hallucinations for Reasoning of Unintentional Activities"
       year: EMNLP 2024
-      description: "S. Grover, V. Vineet, Y. S. Rawat"
-    - title: "CosPlan: A Benchmark for Corrective Sequential Planning"
-      year: Under Review
       description: "S. Grover, V. Vineet, Y. S. Rawat"
     - title: "Revealing the Unseen: Benchmarking Video Action Recognition under Occlusion"
       year: NeurIPS 2023

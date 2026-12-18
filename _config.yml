@@ -10,7 +10,7 @@ email: shgrover@ucsd.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Shresth Grover is an AI researcher and Visiting Researcher at Princeton University's PRISM Lab (MS CS, UC San Diego; B.Tech, IIT Kanpur),
   working on multimodal foundation models, vision-language-action (VLA) models, robot learning and temporal reasoning,
-  with publications at NeurIPS, ECCV, IROS, ACL and EMNLP.
+  with publications at NeurIPS, ICLR, ECCV, IROS, ACL and EMNLP.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -309,7 +309,7 @@ external_links:
 # -----------------------------------------------------------------------------
 
 imagemagick:
-  enabled: true # enables responsive images for your site (recomended, see https://github.com/alshedivat/al-folio/issues/537)
+  enabled: false # enables responsive images for your site (recomended, see https://github.com/alshedivat/al-folio/issues/537)
   widths:
     - 480
     - 800

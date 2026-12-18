@@ -13,6 +13,13 @@
       description:
         - "CPI: 8.9/10"
 
+- title: Experience
+  type: time_table
+  contents:
+    - title: Visiting Researcher
+      institution: PRISM Lab, Princeton University
+      year: May 2026 - Present
+
 - title: Research Projects
   type: time_table
   contents:

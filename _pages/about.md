@@ -10,7 +10,7 @@ profile:
   address: >
     <p>Visiting Researcher, PRISM Lab</p>
     <p>Princeton University</p>
-    <p>shgrover@ucsd.edu | +1 (619) 953-7137</p>
+    <p>shgrover@ucsd.edu</p>
 
 news: false  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
